@@ -61,12 +61,6 @@ ai-news-pulse/
 2. 运行 `agent-reach doctor` 检查可用渠道
 3. 触发关键词：`AI新闻` / `AI news` / `AI脉搏` / `生成新闻网页`
 
-## 🔗 相关项目
-
-- [NLPGM/DOP](https://github.com/NLPGM/DOP) — Dynamic Open-book Prompt for Conversational Recommender System (EMNLP 2023)
-- [NLPGM/CATUS](https://github.com/NLPGM/CATUS) — Pre-Training Across Different Cities for Next POI Recommendation (TWeb 2023)
-- [NLPGM/IDS4NR](https://github.com/NLPGM/IDS4NR) — Intent Disentanglement and Feature Self-supervision for Novel Recommendation (TKDE 2022)
-
 ## 📄 License
 
 MIT
